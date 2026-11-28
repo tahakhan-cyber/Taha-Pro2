@@ -8,7 +8,7 @@ module.exports = {
   config: {
     name: "leave",
     version: "1.0",
-    author: "TAHA KHAN",
+    author: "Eryxenx",
     category: "events"
   },
 
